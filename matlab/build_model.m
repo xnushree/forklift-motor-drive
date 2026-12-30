@@ -85,4 +85,5 @@ for k = 1:size(logs,1)
         'VariableName', logs{k,1}, 'SaveFormat','Timeseries');
     wire(logs{k,2}, [n '/1']);
 end
+Simulink.BlockDiagram.arrangeSystem(m);
 save_system(m);
