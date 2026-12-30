@@ -68,7 +68,9 @@ Simulink (needs MATLAB and Simulink):
 ## Limitations
 This is a simulation with illustrative motor values and no hardware. It does not model PWM
 switching or sensor noise in the current reading. There is no brake or hill-hold logic, so the
-motor rolls back briefly at startup.
+motor rolls back briefly at startup. The pickup at full speed is a deliberate sudden-load test; 
+a real forklift normally lifts a pallet while stopped or creeping. The Simulink controller is 
+hand-written MATLAB code that mirrors the C, and no code is generated from the model.
 
 ## Author
 Anushree Verma
