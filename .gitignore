@@ -1,0 +1,4 @@
+build/
+*.slxc
+slprj/
+*.asv
