@@ -69,3 +69,6 @@ Simulink (needs MATLAB and Simulink):
 This is a simulation with illustrative motor values and no hardware. It does not model PWM
 switching or sensor noise in the current reading. There is no brake or hill-hold logic, so the
 motor rolls back briefly at startup.
+
+## Author
+Anushree Verma
